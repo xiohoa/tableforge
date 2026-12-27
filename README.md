@@ -136,7 +136,7 @@ tableforge/
 │   ├── spots.csv      # 示例：景点表
 │   └── spots.json     # 示例：字段不齐的 JSON
 ├── pyproject.toml     # 打包配置（setuptools，零依赖）
-└── .github/workflows/ci.yml  # CI：Python 3.9 / 3.11 / 3.12 跑测试
+└── .github/workflows/ci.yml  # CI：Python 3.10 / 3.11 / 3.12 跑测试
 ```
 
 ## 开发与测试
