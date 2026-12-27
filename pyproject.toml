@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tableforge"
+version = "0.1.0"
+description = "把 CSV / TSV / JSON 转成 Markdown、HTML 或 CSV 表格的零依赖命令行工具"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["csv", "json", "markdown", "table", "cli"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+tableforge = "tableforge.cli:main"
+
+[tool.setuptools]
+packages = ["tableforge"]
